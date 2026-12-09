@@ -27,9 +27,9 @@ st.write(
 # --------------------------------
 
 news_api_key = st.secrets["NEWS_API_KEY"]
-genai_api_key = st.secrets["GEN_API_KEY"]
+gemini_api_key = st.secrets["GEMINI_API_KEY"]
 
-client = genai(api_key=genai_api_key)
+client = genai(api_key=gemini_api_key)
 
 # --------------------------------
 # 3. FUNCTION TO FETCH NEWS
